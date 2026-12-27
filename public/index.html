@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Krikbuzz Live</title><link rel="stylesheet" href="style.css">
+<header><h1>Krikbuzz Live</h1><span id="conn">Connecting</span></header>
+<main>
+<section id="board"><p id="teams"></p><strong id="score">–</strong><p id="info"></p><p id="recent"></p></section>
+<section><h2>Commentary</h2><ul id="feed"></ul></section>
+<section><h2>Account</h2><p id="who">Log in to predict and chat.</p><input id="name" placeholder="Name (signup only)"><input id="email" type="email" placeholder="Email"><input id="password" type="password" placeholder="Password"><button id="signup">Sign up</button><button id="login">Log in</button><button id="logout">Log out</button></section>
+<section><h2>Predict next over</h2><button class="pick">0-5</button><button class="pick">6-10</button><button class="pick">11+</button><ul id="mine"></ul></section>
+<section><h2>Leaderboard</h2><ol id="leaders"></ol></section>
+<section><h2>Fan chat</h2><ul id="chat"></ul><input id="text" placeholder="Message"><button id="sendChat">Send</button></section>
+<section><h2>Ask the match</h2><input id="question" placeholder="Who is the top scorer?"><button id="ask">Ask</button><p id="answer"></p></section>
+</main><p id="error" role="alert"></p><script src="app.js"></script></html>
